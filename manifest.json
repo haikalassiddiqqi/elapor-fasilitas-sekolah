@@ -1,0 +1,25 @@
+{
+  "name": "SiLapor Sarpras - E-Lapor Fasilitas Sekolah",
+  "short_name": "SiLapor",
+  "description": "Aplikasi web responsif untuk melaporkan kerusakan fasilitas sekolah dan memantau progres perbaikan secara real-time.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%232563eb'/%3E%3Cpath d='M52 138h88v12H52zm12-84h64a8 8 0 0 1 8 8v56a8 8 0 0 1-8 8H64a8 8 0 0 1-8-8V62a8 8 0 0 1 8-8zm12 20v12h40V74zm0 24v12h26V98z' fill='%23ffffff'/%3E%3Ccircle cx='144' cy='52' r='22' fill='%23f59e0b'/%3E%3Cpath d='M144 40v14m0 6v2' stroke='%23ffffff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%232563eb'/%3E%3Cpath d='M138 368h236v32H138zm32-224h172a22 22 0 0 1 22 22v148a22 22 0 0 1-22 22H170a22 22 0 0 1-22-22V166a22 22 0 0 1 22-22zm32 54v32h108v-32zm0 64v32h68v-32z' fill='%23ffffff'/%3E%3Ccircle cx='384' cy='138' r='58' fill='%23f59e0b'/%3E%3Cpath d='M384 106v38m0 18v4' stroke='%23ffffff' stroke-width='14' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
